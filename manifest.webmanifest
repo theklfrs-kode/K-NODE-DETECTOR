@@ -1,0 +1,9 @@
+{
+  "name": "THE K-NODE DETECTOR",
+  "short_name": "K-NODE",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0e0907",
+  "theme_color": "#ff5a00",
+  "icons": []
+}
